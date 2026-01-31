@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox spacing="10" xmlns:fx="http://javafx.com/fxml" fx:controller="com.example.payroll.ui.PayrollController">
+<ComboBox fx:id="typeCombo" promptText="Select Employee Type" />
+<TextField fx:id="idField" promptText="Employee ID" />
+<TextField fx:id="nameField" promptText="Employee Name" />
+<TextField fx:id="param1Field" promptText="Param 1" />
+<TextField fx:id="param2Field" promptText="Param 2" />
+<TextField fx:id="param3Field" promptText="Param 3" />
+<TextField fx:id="param4Field" promptText="Param 4" />
+<Button text="Add Employee" onAction="#addEmployee" />
+<TableView fx:id="table">
+<columns>
+<TableColumn text="ID" fx:id="idCol" />
+<TableColumn text="Name" fx:id="nameCol" />
+<TableColumn text="Type" fx:id="typeCol" />
+<TableColumn text="Salary" fx:id="salaryCol" />
+</columns>
+</TableView>
+</VBox>
