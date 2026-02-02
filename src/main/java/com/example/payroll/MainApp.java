@@ -8,15 +8,15 @@ import javafx.stage.Stage;
 
 
 public class MainApp extends Application {
-@Override
-public void start(Stage stage) throws Exception {
-stage.setScene(new Scene(FXMLLoader.load(getClass().getResource("/payroll.fxml"))));
-stage.setTitle("Payroll Management System");
-stage.show();
-}
+	@Override
+	public void start(Stage stage) throws Exception {
+		stage.setScene(new Scene(FXMLLoader.load(getClass().getResource("/payroll.fxml"))));
+		stage.setTitle("Payroll Management System");
+		stage.show();
+	}
 
 
-public static void main(String[] args) {
-launch(args);
-}
+	public static void main(String[] args) {
+		launch(args);
+	}
 }
